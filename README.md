@@ -9,3 +9,7 @@ One short DIY recipe recreating a Dior Sauvage-inspired scent at home from its p
 ## How it runs
 
 Run `python3 main.py`. It creates `/output` if needed, writes the recipe to `/output/entry.txt`, and prints its character count. Standard library only, no network.
+
+## The recipe in brief
+
+A 2.00 g fragrance concentrate (bergamot FCF 35%, lavender 25%, Sichuan pepper 8%, star anise 3%, ambroxan 20% dilution 22%, vanillin 10% dilution 7%), rested 48 hours, diluted with 8.00 g perfumer's alcohol to 20% eau de parfum strength, macerated 3 weeks, with patch-test, flammability, ventilation and storage safety notes. Original inspired-by formula, not the commercial one.
